@@ -1,0 +1,14 @@
+State Managment
+
++ setState()
++ Getx
+- Provider
++ Riverpod
+- BLoC / Cubit
+
+REST API
+(Representional State Transfer Application Programming Interface)
+
+- Client: Flutter App
+- Server:
+    - 
